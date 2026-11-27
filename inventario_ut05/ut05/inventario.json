@@ -1,0 +1,39 @@
+{
+  "equipos": [
+    {
+      "id": "E01",
+      "tipo": "Puerta de enlace",
+      "ip": "192.0.2.1",
+      "mac": "02:00:00:00:00:01",
+      "ubicacion": "Sin confirmar"
+    },
+    {
+      "id": "E02",
+      "tipo": "Ordenador del aula",
+      "ip": "192.0.2.2",
+      "mac": "02:00:00:00:00:02",
+      "ubicacion": "Aula ASIR"
+    },
+    {
+      "id": "E03",
+      "tipo": "Dispositivo sin identificar",
+      "ip": "192.0.2.3",
+      "mac": "02:00:00:00:00:03",
+      "ubicacion": "Sin confirmar"
+    },
+    {
+      "id": "E04",
+      "tipo": "Dispositivo sin identificar",
+      "ip": "192.0.2.4",
+      "mac": "02:00:00:00:00:04",
+      "ubicacion": "Sin confirmar"
+    },
+    {
+      "id": "E05",
+      "tipo": "Dispositivo sin identificar",
+      "ip": "192.0.2.5",
+      "mac": "02:00:00:00:00:05",
+      "ubicacion": "Sin confirmar"
+    }
+  ]
+}

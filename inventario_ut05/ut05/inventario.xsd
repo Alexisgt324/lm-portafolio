@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <!-- Direcciones IPv4 y MAC con formato controlado. -->
+  <xs:simpleType name="tipoIP"><xs:restriction base="xs:string"><xs:pattern value="(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])(\.(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])){3}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="tipoMAC"><xs:restriction base="xs:string"><xs:pattern value="[0-9A-Fa-f]{2}(:[0-9A-Fa-f]{2}){5}"/></xs:restriction></xs:simpleType>
+  <xs:element name="inventario"><xs:complexType><xs:sequence>
+    <xs:element name="equipo" minOccurs="5" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+      <xs:element name="tipo" type="xs:string"/>
+      <xs:element name="ip" type="tipoIP"/>
+      <xs:element name="mac" type="tipoMAC"/>
+      <xs:element name="ubicacion" type="xs:string"/>
+      <!-- La fecha se incluye cuando está confirmada. -->
+      <xs:element name="fechaCompra" type="xs:date" minOccurs="0"/>
+    </xs:sequence><xs:attribute name="id" type="xs:ID" use="required"/></xs:complexType></xs:element>
+  </xs:sequence></xs:complexType></xs:element>
+</xs:schema>
