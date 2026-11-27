@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<inventario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="inventario.xsd">
+  <equipo id="E01">
+    <tipo>Puerta de enlace</tipo>
+    <ip>192.0.2.1</ip>
+    <mac>02:00:00:00:00:01</mac>
+    <ubicacion>Sin confirmar</ubicacion>
+  </equipo>
+  <equipo id="E02">
+    <tipo>Ordenador del aula</tipo>
+    <ip>192.0.2.2</ip>
+    <mac>02:00:00:00:00:02</mac>
+    <ubicacion>Aula ASIR</ubicacion>
+  </equipo>
+  <equipo id="E03">
+    <tipo>Dispositivo sin identificar</tipo>
+    <ip>192.0.2.3</ip>
+    <mac>02:00:00:00:00:03</mac>
+    <ubicacion>Sin confirmar</ubicacion>
+  </equipo>
+  <equipo id="E04">
+    <tipo>Dispositivo sin identificar</tipo>
+    <ip>192.0.2.4</ip>
+    <mac>02:00:00:00:00:04</mac>
+    <ubicacion>Sin confirmar</ubicacion>
+  </equipo>
+  <equipo id="E05">
+    <tipo>Dispositivo sin identificar</tipo>
+    <ip>192.0.2.5</ip>
+    <mac>02:00:00:00:00:05</mac>
+    <ubicacion>Sin confirmar</ubicacion>
+  </equipo>
+</inventario>
