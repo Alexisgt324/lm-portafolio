@@ -1,0 +1,119 @@
+{
+  "equipos": [
+    {
+      "id": "E01",
+      "tipo": {
+        "valor": "Puerta de enlace",
+        "origen": "observado"
+      },
+      "ip": {
+        "valor": "192.0.2.1",
+        "origen": "anonimizado"
+      },
+      "mac": {
+        "valor": "02:00:00:00:00:01",
+        "origen": "anonimizado"
+      },
+      "ubicacion": {
+        "valor": "Armario de comunicaciones",
+        "origen": "simulado"
+      },
+      "fechaCompra": {
+        "valor": "2024-09-15",
+        "origen": "simulado"
+      }
+    },
+    {
+      "id": "E02",
+      "tipo": {
+        "valor": "Ordenador del aula",
+        "origen": "observado"
+      },
+      "ip": {
+        "valor": "192.0.2.2",
+        "origen": "anonimizado"
+      },
+      "mac": {
+        "valor": "02:00:00:00:00:02",
+        "origen": "anonimizado"
+      },
+      "ubicacion": {
+        "valor": "Aula ASIR",
+        "origen": "observado"
+      },
+      "fechaCompra": {
+        "valor": "2025-09-10",
+        "origen": "simulado"
+      }
+    },
+    {
+      "id": "E03",
+      "tipo": {
+        "valor": "Switch",
+        "origen": "simulado"
+      },
+      "ip": {
+        "valor": "192.0.2.3",
+        "origen": "anonimizado"
+      },
+      "mac": {
+        "valor": "02:00:00:00:00:03",
+        "origen": "anonimizado"
+      },
+      "ubicacion": {
+        "valor": "Armario de red",
+        "origen": "simulado"
+      },
+      "fechaCompra": {
+        "valor": "2024-09-15",
+        "origen": "simulado"
+      }
+    },
+    {
+      "id": "E04",
+      "tipo": {
+        "valor": "Punto de acceso Wi-Fi",
+        "origen": "simulado"
+      },
+      "ip": {
+        "valor": "192.0.2.4",
+        "origen": "anonimizado"
+      },
+      "mac": {
+        "valor": "02:00:00:00:00:04",
+        "origen": "anonimizado"
+      },
+      "ubicacion": {
+        "valor": "Aula ASIR",
+        "origen": "simulado"
+      },
+      "fechaCompra": {
+        "valor": "2024-09-20",
+        "origen": "simulado"
+      }
+    },
+    {
+      "id": "E05",
+      "tipo": {
+        "valor": "Servidor",
+        "origen": "simulado"
+      },
+      "ip": {
+        "valor": "192.0.2.5",
+        "origen": "anonimizado"
+      },
+      "mac": {
+        "valor": "02:00:00:00:00:05",
+        "origen": "anonimizado"
+      },
+      "ubicacion": {
+        "valor": "Armario de servidores",
+        "origen": "simulado"
+      },
+      "fechaCompra": {
+        "valor": "2025-09-12",
+        "origen": "simulado"
+      }
+    }
+  ]
+}

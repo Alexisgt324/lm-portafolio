@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<inventario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="inventario.xsd">
+  <equipo id="E01">
+    <tipo origen="observado">Puerta de enlace</tipo>
+    <ip origen="anonimizado">192.0.2.1</ip>
+    <mac origen="anonimizado">02:00:00:00:00:01</mac>
+    <ubicacion origen="simulado">Armario de comunicaciones</ubicacion>
+    <fechaCompra origen="simulado">2024-09-15</fechaCompra>
+  </equipo>
+  <equipo id="E02">
+    <tipo origen="observado">Ordenador del aula</tipo>
+    <ip origen="anonimizado">192.0.2.2</ip>
+    <mac origen="anonimizado">02:00:00:00:00:02</mac>
+    <ubicacion origen="observado">Aula ASIR</ubicacion>
+    <fechaCompra origen="simulado">2025-09-10</fechaCompra>
+  </equipo>
+  <equipo id="E03">
+    <tipo origen="simulado">Switch</tipo>
+    <ip origen="anonimizado">192.0.2.3</ip>
+    <mac origen="anonimizado">02:00:00:00:00:03</mac>
+    <ubicacion origen="simulado">Armario de red</ubicacion>
+    <fechaCompra origen="simulado">2024-09-15</fechaCompra>
+  </equipo>
+  <equipo id="E04">
+    <tipo origen="simulado">Punto de acceso Wi-Fi</tipo>
+    <ip origen="anonimizado">192.0.2.4</ip>
+    <mac origen="anonimizado">02:00:00:00:00:04</mac>
+    <ubicacion origen="simulado">Aula ASIR</ubicacion>
+    <fechaCompra origen="simulado">2024-09-20</fechaCompra>
+  </equipo>
+  <equipo id="E05">
+    <tipo origen="simulado">Servidor</tipo>
+    <ip origen="anonimizado">192.0.2.5</ip>
+    <mac origen="anonimizado">02:00:00:00:00:05</mac>
+    <ubicacion origen="simulado">Armario de servidores</ubicacion>
+    <fechaCompra origen="simulado">2025-09-12</fechaCompra>
+  </equipo>
+</inventario>
