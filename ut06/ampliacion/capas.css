@@ -1,0 +1,13 @@
+@layer base, componentes, utilidades;
+@import url("../css/estilos.css") layer(base);
+@layer componentes {
+  #catalogo .producto { box-shadow: 0 0 0 2px #152a1d; }
+  .producto {
+    & h3 { color: #152a1d; }
+    &.oferta { border-color: #e6945a; }
+  }
+}
+@layer utilidades {
+  /* Esta capa posterior gana aunque el selector tenga menos especificidad. */
+  .producto { box-shadow: 0 0 0 2px #e6945a; }
+}
