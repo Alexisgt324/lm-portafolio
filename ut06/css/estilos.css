@@ -1,0 +1,57 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 100%; }
+body {
+  margin: 0;
+  color: #222;
+  font: 1rem/1.6 "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+h1, h2, h3 { color: #152a1d; line-height: 1.2; }
+h1 { font-size: 2.5rem; margin: 0; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.25rem; }
+a { color: #804117; }
+img { max-width: 100%; height: auto; }
+.cabecera, .pie { background: #152a1d; color: #f4ead8; padding: 1.5rem; }
+.cabecera img { width: 13rem; }
+.cabecera a, .pie a { color: #f4ead8; }
+.menu { list-style: none; margin: 1rem 0 0; padding: 0; }
+.menu > li { display: inline-block; margin-right: 1.25rem; }
+a[href^="http"]::after { content: " ↗"; }
+a[aria-current="page"] { color: #e6945a; font-weight: 700; }
+main { width: calc(100% - 2rem); max-width: 1100px; margin: 0 auto; }
+.portada, .aviso { padding: 2rem; background: #f4ead8; margin: 2rem 0; }
+.portada { border-radius: .75rem; }
+h1 + p { font-size: 1.125rem; }
+.producto {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  max-width: calc(100% - 1rem);
+  margin: 0 .5rem 1rem;
+  padding: 1rem;
+  border: 1px solid #b8c1ba;
+  border-radius: .75rem;
+  position: relative;
+}
+.producto img { display: block; border-radius: .4rem; }
+.producto h3 { min-height: 2.4em; }
+.producto .descripcion { min-height: 4.8em; }
+.producto:nth-of-type(even) { background: #fcf7ef; }
+.producto.oferta { border-color: #e6945a; }
+.producto.oferta::before {
+  content: "OFERTA"; position: absolute; top: 1.5rem; right: 1.5rem;
+  padding: .125rem .5rem; border-radius: .25rem; background: #e6945a;
+  color: #152a1d; font-size: .75rem; font-weight: 700;
+}
+.precio { color: #152a1d; font-size: 1.125rem; font-weight: 700; }
+.oferta .precio { color: #99501f; }
+.precio del { color: #585858; font-size: .875rem; display: block; }
+.boton {
+  display: inline-block; padding: .65rem 1rem; border-radius: .375rem;
+  color: #f4ead8; background: #152a1d; text-decoration: none; font-weight: 600;
+}
+.boton:hover, .boton:focus-visible { color: #152a1d; background: #e6945a; }
+a:focus-visible { outline: 3px solid #99501f; outline-offset: 3px; }
+.cabecera a:focus-visible, .pie a:focus-visible { outline-color: #e6945a; }
+.aviso { border-left: .35rem solid #e6945a; }
+.aviso h2, .pie p { margin: 0; }
